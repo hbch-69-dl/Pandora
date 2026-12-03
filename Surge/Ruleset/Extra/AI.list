@@ -99,4 +99,5 @@ DOMAIN-SUFFIX,byteoversea.com,extended-matching
 
 # suno
 DOMAIN-SUFFIX,suno.com
-
+# muse
+DOMAIN-SUFFIX,muse.ai
